@@ -1,0 +1,113 @@
+{
+  "Python Developer": [
+    {
+      "id": "py_1",
+      "question": "What is the difference between list and tuple in Python?",
+      "ideal_answer": "Lists are mutable, meaning their elements can be modified, added, or removed after creation, and they are defined using square brackets. Tuples are immutable, meaning once created, their elements cannot be changed, and they are defined using parentheses. Because tuples are immutable, they are generally faster, require less memory, and can be used as keys in dictionaries, whereas lists cannot.",
+      "keywords": ["mutable", "immutable", "brackets", "parentheses", "memory", "modify", "keys", "dictionary"],
+      "explanation": "Tests basic understanding of Python data structures, mutability, performance, and use cases."
+    },
+    {
+      "id": "py_2",
+      "question": "Explain decorators in Python and how they are used.",
+      "ideal_answer": "A decorator is a design pattern in Python that allows a user to add new functionality to an existing object or function without modifying its structure. Decorators are usually called before the definition of a function you want to decorate using the @symbol. They work by wrapping the original function in a wrapper function that performs actions before and after the wrapped function runs, and then returns the wrapped function.",
+      "keywords": ["decorator", "wrapper", "modify", "function", "wrap", "syntactic sugar", "@"],
+      "explanation": "Tests knowledge of advanced Python concepts, meta-programming, and function wrapping."
+    },
+    {
+      "id": "py_3",
+      "question": "What is the difference between __init__ and __new__ in Python classes?",
+      "ideal_answer": "__new__ is the actual constructor method that creates and returns a new instance of the class, whereas __init__ is the initializer method that initializes the newly created object with default or passed values. __new__ is a static method that takes the class itself as the first argument (cls), while __init__ is an instance method that takes the instance itself (self) as the first argument.",
+      "keywords": ["constructor", "initializer", "instance", "cls", "self", "returns", "creates"],
+      "explanation": "Tests object-oriented programming concepts and the internal instance creation lifecycle in Python."
+    },
+    {
+      "id": "py_4",
+      "question": "How does memory management work in Python? Explain garbage collection.",
+      "ideal_answer": "Memory management in Python is managed automatically by the Python Memory Manager and runtime environment. It uses reference counting as its primary mechanism, where Python keeps track of the number of references to each object. When reference count drops to zero, the memory is deallocated. To handle reference cycles (where two objects reference each other), Python uses a generational garbage collector that runs periodically to detect and clean up cyclic references.",
+      "keywords": ["reference counting", "garbage collection", "cyclic reference", "memory manager", "generation", "deallocate"],
+      "explanation": "Tests deep understanding of Python internals, reference counting, and garbage collection."
+    },
+    {
+      "id": "py_5",
+      "question": "What are generators in Python, and how do they differ from regular functions?",
+      "ideal_answer": "Generators are special functions that return an iterator, yielding values one at a time using the yield keyword instead of return. Unlike regular functions which run to completion and return all results at once (storing them in memory), generators pause execution and maintain their state between calls, making them highly memory efficient for processing large datasets.",
+      "keywords": ["yield", "iterator", "memory efficient", "lazy evaluation", "state", "pause"],
+      "explanation": "Tests understanding of memory efficiency, iterators, generators, and lazy evaluation."
+    }
+  ],
+  "Data Analyst": [
+    {
+      "id": "da_1",
+      "question": "What is the difference between WHERE and HAVING clauses in SQL?",
+      "ideal_answer": "The WHERE clause is used to filter records from a table before any groupings are made, and it cannot contain aggregate functions like SUM, AVG, or COUNT. The HAVING clause is used to filter groups created by the GROUP BY clause, meaning it is applied after aggregation and can contain aggregate functions.",
+      "keywords": ["where", "having", "group by", "filter", "aggregate", "aggregation", "before", "after"],
+      "explanation": "Tests fundamental SQL queries, order of execution, and group filtering."
+    },
+    {
+      "id": "da_2",
+      "question": "Explain the difference between inner join, left join, and right join.",
+      "ideal_answer": "An Inner Join returns only the rows that have matching values in both tables. A Left Join returns all rows from the left table, and the matched rows from the right table, filling with NULL values for any unmatched right rows. A Right Join returns all rows from the right table, and the matched rows from the left table, filling with NULL values for any unmatched left rows.",
+      "keywords": ["inner join", "left join", "right join", "matching", "null", "all rows", "intersection"],
+      "explanation": "Tests core relational database concepts and join operations."
+    },
+    {
+      "id": "da_3",
+      "question": "What are outliers, and how do you handle them in a dataset?",
+      "ideal_answer": "Outliers are data points that differ significantly from other observations in a dataset. They can be detected using methods like the Z-score, IQR (Interquartile Range) boxplots, or scatter plots. Outliers can be handled by removing them (if they are errors), transforming the data (like log transformation), imputing them with mean/median values, or keeping them if they represent genuine rare occurrences.",
+      "keywords": ["outliers", "z-score", "iqr", "boxplot", "impute", "remove", "transform", "median"],
+      "explanation": "Tests data cleaning, anomaly detection, and data preprocessing skills."
+    },
+    {
+      "id": "da_4",
+      "question": "Explain the difference between long format and wide format data.",
+      "ideal_answer": "In wide format data, each subject or entity has a single row, and different variables or time periods are represented in separate columns. In long format data, each row represents a single observation or time point, meaning a single subject will have multiple rows with one column for the variable names and another column for the values. Long format is generally preferred for data analysis and visualization libraries like Seaborn or ggplot.",
+      "keywords": ["wide format", "long format", "columns", "rows", "subject", "variable", "melt", "pivot"],
+      "explanation": "Tests data reshaping, tidy data principles, and data manipulation."
+    },
+    {
+      "id": "da_5",
+      "question": "What is A/B testing, and how does it work?",
+      "ideal_answer": "A/B testing is a statistical methodology used to compare two versions of a webpage, app, or marketing campaign to see which one performs better. Users are randomly split into group A (control) and group B (variant). Data on user interactions is collected, and hypothesis testing (like a t-test) is conducted to determine if the difference in conversion rate or metric is statistically significant.",
+      "keywords": ["hypothesis", "t-test", "statistically significant", "control", "variant", "conversion", "randomly"],
+      "explanation": "Tests statistical foundations, experimentation, and business analytics reasoning."
+    }
+  ],
+  "AI Engineer": [
+    {
+      "id": "ai_1",
+      "question": "Explain the difference between Supervised and Unsupervised Learning.",
+      "ideal_answer": "Supervised learning uses labeled training data, where each input has a corresponding correct output label, and the goal is to learn a mapping function from inputs to outputs (e.g., classification or regression). Unsupervised learning uses unlabeled data, and the model attempts to find underlying patterns, structures, or groupings within the data without feedback on correctness (e.g., clustering or dimensionality reduction).",
+      "keywords": ["supervised", "unsupervised", "labeled", "unlabeled", "classification", "regression", "clustering", "patterns"],
+      "explanation": "Tests basic machine learning paradigms and classification vs. clustering."
+    },
+    {
+      "id": "ai_2",
+      "question": "What is overfitting in machine learning, and how can you prevent it?",
+      "ideal_answer": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and outliers, causing it to perform poorly on unseen validation or test data. It can be prevented by using regularization techniques (like L1/L2), cross-validation, gathering more training data, reducing model complexity, pruning trees, or using dropout in neural networks.",
+      "keywords": ["overfitting", "noise", "validation", "generalize", "regularization", "dropout", "cross-validation", "complexity"],
+      "explanation": "Tests understanding of generalization, model evaluation, and regularizations."
+    },
+    {
+      "id": "ai_3",
+      "question": "Explain the gradient descent algorithm. What are learning rates?",
+      "ideal_answer": "Gradient descent is an optimization algorithm used to minimize a loss function by iteratively moving in the direction of steepest descent, defined by the negative of the gradient. The learning rate is a hyperparameter that controls the step size taken at each iteration. If the learning rate is too large, the algorithm may overshoot the minimum and diverge; if it is too small, convergence will be extremely slow.",
+      "keywords": ["gradient descent", "optimize", "loss function", "learning rate", "overshoot", "step size", "convergence", "minimum"],
+      "explanation": "Tests optimization principles, calculus foundations, and model convergence."
+    },
+    {
+      "id": "ai_4",
+      "question": "What is the difference between Bagging and Boosting?",
+      "ideal_answer": "Bagging (Bootstrap Aggregating) builds multiple decision trees in parallel using bootstrapped samples of the training data and averages their predictions to reduce variance (e.g., Random Forest). Boosting builds models sequentially, where each new model focuses on correcting the errors made by previous models, combining them with weights to reduce bias (e.g., Gradient Boosting, XGBoost).",
+      "keywords": ["bagging", "boosting", "parallel", "sequential", "variance", "bias", "random forest", "errors", "xgboost"],
+      "explanation": "Tests knowledge of ensemble learning methods and variance-bias trade-offs."
+    },
+    {
+      "id": "ai_5",
+      "question": "Explain the concept of Word Embeddings in NLP.",
+      "ideal_answer": "Word embeddings are dense, low-dimensional vector representations of words where words with similar meanings are mapped closer together in a continuous vector space. They capture semantic and syntactic relationships between words. Popular techniques to generate word embeddings include Word2Vec, GloVe, and FastText, which learn these representations by observing words in contexts across large text corpora.",
+      "keywords": ["embeddings", "vector space", "semantic", "word2vec", "dense", "glove", "similar meaning"],
+      "explanation": "Tests core NLP concepts, text representations, and vector semantics."
+    }
+  ]
+}

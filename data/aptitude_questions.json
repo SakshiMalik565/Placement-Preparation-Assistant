@@ -1,0 +1,152 @@
+{
+  "Quantitative Ability": [
+    {
+      "id": "quant_1",
+      "question": "A train 125 m long passes a man, running at 5 km/hr in the same direction in which the train is going, in 10 seconds. What is the speed of the train?",
+      "options": [
+        "45 km/hr",
+        "50 km/hr",
+        "54 km/hr",
+        "55 km/hr"
+      ],
+      "correct_option": 1,
+      "explanation": "Speed of the train relative to man = (Length of train) / Time = 125 / 10 = 12.5 m/s.\nConvert to km/hr: 12.5 * (18/5) = 45 km/hr.\nLet the speed of the train be x km/hr. Relative speed in same direction = (x - 5) km/hr.\nTherefore, x - 5 = 45 => x = 50 km/hr."
+    },
+    {
+      "id": "quant_2",
+      "question": "If 15 men can complete a work in 12 days, how many days will 18 men take to complete the same work?",
+      "options": [
+        "8 days",
+        "10 days",
+        "12 days",
+        "15 days"
+      ],
+      "correct_option": 1,
+      "explanation": "Using the formula M1 * D1 = M2 * D2:\n15 * 12 = 18 * D2\n180 = 18 * D2 => D2 = 10 days."
+    },
+    {
+      "id": "quant_3",
+      "question": "A sum of money at simple interest amounts to $815 in 3 years and to $854 in 4 years. What is the sum?",
+      "options": [
+        "$650",
+        "$690",
+        "$698",
+        "$700"
+      ],
+      "correct_option": 2,
+      "explanation": "Simple Interest (S.I.) for 1 year = $854 - $815 = $39.\nS.I. for 3 years = $39 * 3 = $117.\nPrincipal (Sum) = Amount after 3 years - S.I. for 3 years = $815 - $117 = $698."
+    },
+    {
+      "id": "quant_4",
+      "question": "What is the probability of drawing a red card or a King from a standard deck of 52 cards?",
+      "options": [
+        "7/13",
+        "1/2",
+        "15/26",
+        "8/13"
+      ],
+      "correct_option": 0,
+      "explanation": "Total cards = 52. Number of red cards = 26. Number of Kings = 4. Number of red Kings = 2.\nProbability(Red or King) = P(Red) + P(King) - P(Red and King) = 26/52 + 4/52 - 2/52 = 28/52 = 7/13."
+    }
+  ],
+  "Logical Reasoning": [
+    {
+      "id": "logic_1",
+      "question": "Look at this series: 2, 1, (1/2), (1/4), ... What number should come next?",
+      "options": [
+        "1/3",
+        "1/8",
+        "2/8",
+        "1/16"
+      ],
+      "correct_option": 1,
+      "explanation": "This is a simple division series. Each number is half of the previous number (divided by 2).\n(1/4) / 2 = 1/8."
+    },
+    {
+      "id": "logic_2",
+      "question": "If in a certain language, POPULAR is coded as QPQVMBS, how is FAMOUS coded in that language?",
+      "options": [
+        "GBNPTT",
+        "GCNPVT",
+        "GBNPVT",
+        "GCOPVT"
+      ],
+      "correct_option": 2,
+      "explanation": "The coding pattern is +1 for each letter:\nP -> Q (+1)\nO -> P (+1)\nP -> Q (+1)\nU -> V (+1)\nL -> M (+1)\nA -> B (+1)\nR -> S (+1)\nApplying same pattern to FAMOUS:\nF (+1) = G\nA (+1) = B\nM (+1) = N\nO (+1) = P\nU (+1) = V\nS (+1) = T\nSo, FAMOUS is coded as GBNPVT."
+    },
+    {
+      "id": "logic_3",
+      "question": "A is the father of B. C is the sister of B. D is the mother of A. How is C related to D?",
+      "options": [
+        "Granddaughter",
+        "Daughter",
+        "Sister-in-law",
+        "Aunt"
+      ],
+      "correct_option": 0,
+      "explanation": "A is B's father. C is B's sister, so C is A's daughter.\nD is A's mother, so D is the grandmother of C.\nTherefore, C is the granddaughter of D."
+    },
+    {
+      "id": "logic_4",
+      "question": "Statement: All mangoes are golden in color. No golden-colored things are cheap.\nConclusions:\n1) All mangoes are cheap.\n2) Golden-colored mangoes are not cheap.",
+      "options": [
+        "Only conclusion 1 follows",
+        "Only conclusion 2 follows",
+        "Both conclusions follow",
+        "Neither conclusion follows"
+      ],
+      "correct_option": 1,
+      "explanation": "Since all mangoes are golden in color, and no golden-colored things are cheap, it follows that no mangoes are cheap. Conclusion 1 does not follow.\nSince all mangoes are golden in color, all mangoes are golden-colored mangoes. And since they are golden, they are not cheap. Therefore, conclusion 2 follows."
+    }
+  ],
+  "Verbal Ability": [
+    {
+      "id": "verbal_1",
+      "question": "Find the synonym of 'PRAGMATIC'.",
+      "options": [
+        "Idealistic",
+        "Practical",
+        "Unrealistic",
+        "Playful"
+      ],
+      "correct_option": 1,
+      "explanation": "'Pragmatic' means dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations. Hence, 'Practical' is the closest synonym."
+    },
+    {
+      "id": "verbal_2",
+      "question": "Choose the word that is opposite in meaning to 'EPHEMERAL'.",
+      "options": [
+        "Transient",
+        "Eternal",
+        "Fleeting",
+        "Brief"
+      ],
+      "correct_option": 1,
+      "explanation": "'Ephemeral' means lasting for a very short time. The antonym (opposite) is 'Eternal', which means lasting or existing forever."
+    },
+    {
+      "id": "verbal_3",
+      "question": "Identify the grammatically correct sentence.",
+      "options": [
+        "Each of the candidates have submitted their resume.",
+        "Each of the candidates has submitted his or her resume.",
+        "Each of the candidates has submitted their resume.",
+        "Each of the candidate have submitted their resume."
+      ],
+      "correct_option": 1,
+      "explanation": "'Each' is a singular pronoun and requires a singular verb ('has') and singular possessive pronouns ('his or her'). Therefore, 'Each of the candidates has submitted his or her resume' is grammatically correct."
+    },
+    {
+      "id": "verbal_4",
+      "question": "Fill in the blank: The manager was _______ about the project's success, but remained cautious.",
+      "options": [
+        "pessimistic",
+        "indifferent",
+        "optimistic",
+        "doubtful"
+      ],
+      "correct_option": 2,
+      "explanation": "The conjunction 'but' indicates a contrast. 'Remained cautious' contrasts with a positive feeling. 'Optimistic' (hopeful and confident about the future) fits perfectly in this context."
+    }
+  ]
+}
